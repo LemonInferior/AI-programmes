@@ -1,0 +1,5 @@
+{
+  "name": "StockHunter AI",
+  "description": "Aplikacja wykorzystująca AI do analizy rynków finansowych w czasie rzeczywistym. Wyszukuje silne sygnały kupna na podstawie danych z sieci i tworzy ranking spółek.",
+  "requestFramePermissions": []
+}
